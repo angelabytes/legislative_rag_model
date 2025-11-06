@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  transcript-rag:
+    build: .
+    container_name: transcript-rag
+    volumes:
+      # Mount data directory so transcripts are accessible
+      - ./data:/app/data
+      # Cache models between runs
+      - model-cache:/app/.cache
+    environment:
+      - HF_HOME=/app/.cache
+    # Keep container running for interactive use
+    stdin_open: true
+    tty: true
+    command: /bin/bash
+
+volumes:
+  model-cache:

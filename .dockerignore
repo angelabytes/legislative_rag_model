@@ -1,0 +1,19 @@
+# Docker ignore (similar to .gitignore)
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info
+
+# Don't copy these into image (will be mounted as volumes)
+data/transcripts/
+data/hearing_notices/2025/
+data/legislative_summary.txt
+
+# Keep for building
+!data/uh_bills.json

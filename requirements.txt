@@ -1,0 +1,13 @@
+# RAG/ML Dependencies
+transformers
+torch
+sentence-transformers
+accelerate
+
+# HTML Parsing (for hearing notices)
+beautifulsoup4
+lxml
+
+# Utilities
+requests
+python-dateutil
