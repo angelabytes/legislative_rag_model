@@ -3,6 +3,8 @@
 Retrieval-Augmented Generation (RAG) system for analyzing Hawaii State Legislature transcripts and tracking University of Hawaii-related bills.
 
 > **License:** Proprietary - View Only. See [LICENSE](LICENSE) file for details.
+> 
+> **Repository Status:** Private - UH GrootAI Team Access Only
 
 ## Project Structure
 
@@ -23,6 +25,12 @@ transcript-rag/
 ```
 
 ## Setup
+
+### Data Files Required
+
+Before running the scripts, obtain these files from the GrootAI team folder:
+- `uh_bills.json` → place in `data/uh_bills.json`
+- `legislative_summary.txt` → place in `data/legislative_summary.txt` (if regenerating bills)
 
 ### Option 1: Local Setup
 

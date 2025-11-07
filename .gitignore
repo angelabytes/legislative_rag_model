@@ -35,8 +35,12 @@ data/transcripts/
 data/hearing_notices/2025/
 2025_legislative_summary_final.pdf
 
-# Keep only the parsed bills JSON
-!data/uh_bills.json
+# UH Bills - get from team folder (don't commit)
+data/uh_bills.json
+
+# Training data - commit if needed for team
+!data/training/
+data/training/*.json
 
 # Model cache (huggingface models are large)
 models/
